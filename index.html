@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Computer Science capstone ePortfolio draft featuring the Travlr Getaways full-stack application.">
+  <title>Computer Science ePortfolio | Marcelo Dadino</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Portfolio home">
+      <span class="brand-mark" aria-hidden="true">MD</span>
+      <span>Computer Science <span class="muted">/</span> ePortfolio</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#artifact">Travlr project</a>
+      <a href="#enhancements">Enhancement plan</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CS 499 Capstone · Portfolio draft</p>
+        <h1>Building useful software<br><span class="accent">from interface to data.</span></h1>
+        <p class="hero-intro">This portfolio follows one full-stack travel application through software design, algorithms and data structures, and database improvements.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#artifact">Explore the Travlr project <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#enhancements">View the enhancement plan</a>
+        </div>
+        <p class="draft-note"><strong>Draft status:</strong> personal biography, completed enhancements, code review video, and final reflections will be added as the capstone progresses.</p>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio focus">
+        <p class="card-label">Portfolio focus</p>
+        <div class="stack-list">
+          <div><span class="stack-icon">01</span><span>Software design<br><small>Maintainable, safer APIs</small></span></div>
+          <div><span class="stack-icon">02</span><span>Algorithms<br><small>Ranked trip recommendations</small></span></div>
+          <div><span class="stack-icon">03</span><span>Databases<br><small>Reliable data and queries</small></span></div>
+        </div>
+        <p class="card-foot">One artifact · three connected improvements</p>
+      </aside>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / Introduction</p>
+        <h2>A portfolio in progress</h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead">I am completing the Computer Science capstone and using this portfolio to connect coursework with practical software development.</p>
+        <div class="draft-card">
+          <p class="card-label">Personal introduction to complete</p>
+          <ul>
+            <li>Add how long I have been in the program.</li>
+            <li>Add three specific skills or concepts I learned.</li>
+            <li>Confirm my career goal and specialization.</li>
+            <li>Add accurate examples of teamwork and stakeholder communication.</li>
+          </ul>
+          <a class="text-link" href="https://github.com/MarceloDadino?tab=repositories" target="_blank" rel="noreferrer">GitHub repositories <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap project-section" id="artifact">
+      <div class="section-heading">
+        <p class="eyebrow">02 / Selected artifact</p>
+        <h2>Travlr Getaways</h2>
+        <p class="section-summary">A CS 465 Full Stack Development project with a customer-facing site, an administration interface, an Express API, and MongoDB data.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-panel project-dark">
+          <div class="panel-top"><span class="tag">Original artifact</span><span class="project-number">CS 465</span></div>
+          <h3>A connected travel application</h3>
+          <p>The existing project uses Express and Handlebars for customer pages, Angular for trip administration, and Mongoose to read and update trip records in MongoDB.</p>
+          <div class="feature-list">
+            <div><span aria-hidden="true">↗</span> Trip listing and detail routes</div>
+            <div><span aria-hidden="true">↗</span> Admin create, edit, and delete workflows</div>
+            <div><span aria-hidden="true">↗</span> REST API backed by MongoDB</div>
+          </div>
+          <a class="button button-light" href="https://github.com/MarceloDadino/cs465-fullstack" target="_blank" rel="noreferrer">Open source repository <span aria-hidden="true">↗</span></a>
+          <p class="small-note">The repository is private. This draft links to it for the owner; a public portfolio will need an approved source-code sharing approach.</p>
+        </article>
+        <article class="project-panel project-light">
+          <p class="card-label">Code review video</p>
+          <div class="video-placeholder" aria-label="Code review video not yet added">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span>Video link will be added<br><small>Module Two deliverable</small></span>
+          </div>
+          <p class="video-caption">The review will explain the current workflows, areas for improvement, and why each enhancement matters to users and maintainers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap enhancement-section" id="enhancements">
+      <div class="section-heading">
+        <p class="eyebrow">03 / Enhancement plan</p>
+        <h2>Three improvements, one system</h2>
+        <p class="section-summary">These are planned enhancements, not claims that the work is already complete.</p>
+      </div>
+      <div class="enhancement-grid">
+        <article class="enhancement-card">
+          <span class="enhancement-index">01</span>
+          <p class="eyebrow">Software design and engineering</p>
+          <h3>Make the API easier to maintain and safer to use</h3>
+          <p>Separate validation and trip operations from route wiring, use consistent responses, test the API, restrict administrative actions, and replace wildcard CORS with approved origins.</p>
+          <div class="outcome-tags"><span>Collaboration</span><span>Communication</span><span>Security</span></div>
+        </article>
+        <article class="enhancement-card">
+          <span class="enhancement-index">02</span>
+          <p class="eyebrow">Algorithms and data structures</p>
+          <h3>Recommend the best trips for a traveler</h3>
+          <p>Score trips against a traveler’s budget, duration, and interests. Use a bounded min-heap to return the top K matches with O(n log K) ranking work after scanning n trips.</p>
+          <div class="outcome-tags"><span>Algorithm design</span><span>Trade-offs</span><span>Testing</span></div>
+        </article>
+        <article class="enhancement-card">
+          <span class="enhancement-index">03</span>
+          <p class="eyebrow">Databases</p>
+          <h3>Improve data quality and retrieval</h3>
+          <p>Represent trip nights and prices consistently, migrate existing records safely, enforce unique trip codes, and add validated filters and pagination backed by suitable indexes.</p>
+          <div class="outcome-tags"><span>Data modeling</span><span>Query design</span><span>Privacy</span></div>
+        </article>
+      </div>
+      <div class="principle-banner">
+        <span class="principle-icon" aria-hidden="true">⌘</span>
+        <p><strong>How I will evaluate the changes</strong><br>Use tests, query-plan evidence, and clear before-and-after examples. Report measurements only after collecting them.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap reflection-section" id="reflection">
+      <div class="section-heading">
+        <p class="eyebrow">04 / Reflection</p>
+        <h2>Learning, evidence, and growth</h2>
+      </div>
+      <div class="reflection-grid">
+        <article>
+          <span class="reflection-mark">A</span>
+          <h3>Artifact narratives</h3>
+          <p>Each narrative will explain what changed, what I learned, what feedback shaped the work, and which course outcomes the completed evidence supports.</p>
+          <span class="status-label">To be completed after enhancements</span>
+        </article>
+        <article>
+          <span class="reflection-mark">B</span>
+          <h3>Professional self-assessment</h3>
+          <p>The final introduction will connect specific program examples in collaboration, communication, algorithms, software engineering, databases, and security to my career direction.</p>
+          <span class="status-label">Personal examples needed</span>
+        </article>
+      </div>
+      <p class="ai-note"><strong>AI use:</strong> ChatGPT assisted with organizing the draft and suggesting enhancement ideas. Technical plans and personal reflections will be reviewed and revised by the student.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <div><span class="brand-mark" aria-hidden="true">MD</span><span>Computer Science ePortfolio</span></div>
+      <p>CS 499 Capstone · Draft for review</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
