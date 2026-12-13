@@ -4,4 +4,4 @@
 - Live MongoDB migration and query-plan evidence were not available in the workspace.
 - Instructor feedback and LMS receipts were not present in the source materials.
 - The code-review video has computer-generated narration; review it and personalize/replace the voice if required.
-- Confirm the Pages URL after publishing.
+- GitHub Pages deployment was completed and verified at https://marcelodadino.github.io.
