@@ -1,166 +1,87 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Computer Science capstone ePortfolio draft featuring the Travlr Getaways full-stack application.">
-  <title>Computer Science ePortfolio | Marcelo Dadino</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Portfolio home">
-      <span class="brand-mark" aria-hidden="true">MD</span>
-      <span>Computer Science <span class="muted">/</span> ePortfolio</span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#artifact">Travlr project</a>
-      <a href="#enhancements">Enhancement plan</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero section-wrap" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> CS 499 Capstone · Portfolio draft</p>
-        <h1>Building useful software<br><span class="accent">from interface to data.</span></h1>
-        <p class="hero-intro">This portfolio follows one full-stack travel application through software design, algorithms and data structures, and database improvements.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#artifact">Explore the Travlr project <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="#enhancements">View the enhancement plan</a>
-        </div>
-        <p class="draft-note"><strong>Draft status:</strong> personal biography, completed enhancements, code review video, and final reflections will be added as the capstone progresses.</p>
-      </div>
-      <aside class="hero-card" aria-label="Portfolio focus">
-        <p class="card-label">Portfolio focus</p>
-        <div class="stack-list">
-          <div><span class="stack-icon">01</span><span>Software design<br><small>Maintainable, safer APIs</small></span></div>
-          <div><span class="stack-icon">02</span><span>Algorithms<br><small>Ranked trip recommendations</small></span></div>
-          <div><span class="stack-icon">03</span><span>Databases<br><small>Reliable data and queries</small></span></div>
-        </div>
-        <p class="card-foot">One artifact · three connected improvements</p>
-      </aside>
-    </section>
-
-    <section class="section-wrap about-section" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">01 / Introduction</p>
-        <h2>A portfolio in progress</h2>
-      </div>
-      <div class="about-grid">
-        <p class="lead">I am completing the Computer Science capstone and using this portfolio to connect coursework with practical software development.</p>
-        <div class="draft-card">
-          <p class="card-label">Personal introduction to complete</p>
-          <ul>
-            <li>Add how long I have been in the program.</li>
-            <li>Add three specific skills or concepts I learned.</li>
-            <li>Confirm my career goal and specialization.</li>
-            <li>Add accurate examples of teamwork and stakeholder communication.</li>
-          </ul>
-          <a class="text-link" href="https://github.com/MarceloDadino?tab=repositories" target="_blank" rel="noreferrer">GitHub repositories <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-wrap project-section" id="artifact">
-      <div class="section-heading">
-        <p class="eyebrow">02 / Selected artifact</p>
-        <h2>Travlr Getaways</h2>
-        <p class="section-summary">A CS 465 Full Stack Development project with a customer-facing site, an administration interface, an Express API, and MongoDB data.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-panel project-dark">
-          <div class="panel-top"><span class="tag">Original artifact</span><span class="project-number">CS 465</span></div>
-          <h3>A connected travel application</h3>
-          <p>The existing project uses Express and Handlebars for customer pages, Angular for trip administration, and Mongoose to read and update trip records in MongoDB.</p>
-          <div class="feature-list">
-            <div><span aria-hidden="true">↗</span> Trip listing and detail routes</div>
-            <div><span aria-hidden="true">↗</span> Admin create, edit, and delete workflows</div>
-            <div><span aria-hidden="true">↗</span> REST API backed by MongoDB</div>
-          </div>
-          <a class="button button-light" href="https://github.com/MarceloDadino/cs465-fullstack" target="_blank" rel="noreferrer">Open source repository <span aria-hidden="true">↗</span></a>
-          <p class="small-note">The repository is private. This draft links to it for the owner; a public portfolio will need an approved source-code sharing approach.</p>
-        </article>
-        <article class="project-panel project-light">
-          <p class="card-label">Code review video</p>
-          <div class="video-placeholder" aria-label="Code review video not yet added">
-            <span class="play-icon" aria-hidden="true">▶</span>
-            <span>Video link will be added<br><small>Module Two deliverable</small></span>
-          </div>
-          <p class="video-caption">The review will explain the current workflows, areas for improvement, and why each enhancement matters to users and maintainers.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section-wrap enhancement-section" id="enhancements">
-      <div class="section-heading">
-        <p class="eyebrow">03 / Enhancement plan</p>
-        <h2>Three improvements, one system</h2>
-        <p class="section-summary">These are planned enhancements, not claims that the work is already complete.</p>
-      </div>
-      <div class="enhancement-grid">
-        <article class="enhancement-card">
-          <span class="enhancement-index">01</span>
-          <p class="eyebrow">Software design and engineering</p>
-          <h3>Make the API easier to maintain and safer to use</h3>
-          <p>Separate validation and trip operations from route wiring, use consistent responses, test the API, restrict administrative actions, and replace wildcard CORS with approved origins.</p>
-          <div class="outcome-tags"><span>Collaboration</span><span>Communication</span><span>Security</span></div>
-        </article>
-        <article class="enhancement-card">
-          <span class="enhancement-index">02</span>
-          <p class="eyebrow">Algorithms and data structures</p>
-          <h3>Recommend the best trips for a traveler</h3>
-          <p>Score trips against a traveler’s budget, duration, and interests. Use a bounded min-heap to return the top K matches with O(n log K) ranking work after scanning n trips.</p>
-          <div class="outcome-tags"><span>Algorithm design</span><span>Trade-offs</span><span>Testing</span></div>
-        </article>
-        <article class="enhancement-card">
-          <span class="enhancement-index">03</span>
-          <p class="eyebrow">Databases</p>
-          <h3>Improve data quality and retrieval</h3>
-          <p>Represent trip nights and prices consistently, migrate existing records safely, enforce unique trip codes, and add validated filters and pagination backed by suitable indexes.</p>
-          <div class="outcome-tags"><span>Data modeling</span><span>Query design</span><span>Privacy</span></div>
-        </article>
-      </div>
-      <div class="principle-banner">
-        <span class="principle-icon" aria-hidden="true">⌘</span>
-        <p><strong>How I will evaluate the changes</strong><br>Use tests, query-plan evidence, and clear before-and-after examples. Report measurements only after collecting them.</p>
-      </div>
-    </section>
-
-    <section class="section-wrap reflection-section" id="reflection">
-      <div class="section-heading">
-        <p class="eyebrow">04 / Reflection</p>
-        <h2>Learning, evidence, and growth</h2>
-      </div>
-      <div class="reflection-grid">
-        <article>
-          <span class="reflection-mark">A</span>
-          <h3>Artifact narratives</h3>
-          <p>Each narrative will explain what changed, what I learned, what feedback shaped the work, and which course outcomes the completed evidence supports.</p>
-          <span class="status-label">To be completed after enhancements</span>
-        </article>
-        <article>
-          <span class="reflection-mark">B</span>
-          <h3>Professional self-assessment</h3>
-          <p>The final introduction will connect specific program examples in collaboration, communication, algorithms, software engineering, databases, and security to my career direction.</p>
-          <span class="status-label">Personal examples needed</span>
-        </article>
-      </div>
-      <p class="ai-note"><strong>AI use:</strong> ChatGPT assisted with organizing the draft and suggesting enhancement ideas. Technical plans and personal reflections will be reviewed and revised by the student.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="section-wrap footer-inner">
-      <div><span class="brand-mark" aria-hidden="true">MD</span><span>Computer Science ePortfolio</span></div>
-      <p>CS 499 Capstone · Draft for review</p>
-      <a href="#top">Back to top ↑</a>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Marcelo Dadino's CS 499 portfolio showing full-stack growth through Travlr Getaways."><title>Marcelo Dadino | Computer Science ePortfolio</title><link rel="stylesheet" href="styles.css"></head><body><a class="skip" href="#main">Skip to main content</a><header><a class="brand" href="#top"><span>MD</span> Computer Science <small>ePortfolio</small></a><button class="toggle" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main navigation"><a href="#assessment">Self-assessment</a><a href="#artifacts">Artifacts</a><a href="#review">Code review</a><a href="#narratives">Narratives</a><a href="#outcomes">Outcomes</a></nav></header><main id="main"><section class="hero wrap" id="top"><div><p class="eyebrow">CS 499 CAPSTONE · FULL-STACK WEB DEVELOPMENT</p><h1>Software that connects people, logic, and data.</h1><p class="lead">I am Marcelo Dadino, a Computer Science student preparing for a career in full-stack web development. This portfolio shows how I improved one travel application across software design, algorithms, and databases.</p><p><a class="btn" href="#assessment">Read my self-assessment</a> <a class="btn outline" href="#artifacts">Explore the artifacts</a></p></div><aside><p class="eyebrow">ONE PROJECT · THREE ENHANCEMENTS</p><ol><li>Safer, maintainable API</li><li>Top-K trip recommendations</li><li>Consistent data and bounded queries</li></ol><p>Each section explains what changed, why it matters, and where to inspect the work.</p></aside></section><section class="wrap section" id="assessment"><p class="eyebrow">01 · INTRODUCTION</p><h2>Professional self-assessment</h2><div class="prose"><h3>Career direction and strengths</h3>
+<p>I have spent three years in the Computer Science program and am completing the capstone with a clearer view of the work I want to pursue. My career goal is to become a full-stack software developer, specializing in web application development. I am drawn to building systems where the interface, application logic, and data layer work together to solve practical problems. I value software that is understandable to users and maintainers, protects the information it handles, and can improve through evidence and feedback.</p>
+<p>Coursework has helped me build a foundation across programming, databases, system design, and security. In CS 360, I planned an event-tracking mobile application around user needs such as recording event details and receiving reminders. In CYB 210, I designed a network configuration connecting office networks through address plans, routing, DHCP relay, and NAT/PAT. Those assignments outside this portfolio helped me turn scenarios into structured designs and explain choices that affect users and organizations.</p>
+<h3>Collaboration and communication</h3>
+<p>I have learned that collaboration includes making requirements visible, explaining trade-offs in language stakeholders can use, inviting review early, and responding constructively when someone identifies a gap. My capstone code review is organized for peers or a manager: it walks through the existing system, explains risks and proposed changes, and raises decisions that benefit from feedback. I have not included instructor comments that were unavailable in my project materials, so incorporating actual reviewer feedback remains an important final step. I will use feedback to improve the artifact and record the decision it informed.</p>
+<p>Written communication has been a practical part of my development. My design documents, milestone narratives, and this portfolio connect technical choices to user needs and course outcomes. I am learning to adapt detail to the audience: a maintainer needs implementation and testing details, while a manager needs the problem, impact, and trade-offs.</p>
+<h3>Engineering, algorithms, data, and security</h3>
+<p>The Travlr project gave me a connected place to apply software engineering and database concepts. I separated API responsibilities, added validation and consistent error responses, and protected administrative changes. For recommendations, I used a bounded min-heap to retain the best K eligible trips while scanning the catalog. Its ranking work is O(n log K), with deterministic tie-breaking. This helped me see that a useful algorithm starts with explicit eligibility and ranking rules, then makes its performance and trade-offs understandable.</p>
+<p>The database enhancement reinforced how data modeling affects every application layer. I changed trip duration and price to explicit numeric values, planned a cautious migration that reports records needing review, and added validated filters, sorting, pagination, and supporting indexes. I reran the automated unit suite after the final API controller adjustment, and all 19 tests passed. A live migration and query-plan comparison were not available in the workspace. Server-side allow-lists, input validation, administrative authorization, origin restrictions, and safe error responses address risks that client-side checks cannot. The shared administrator-token approach is a coursework demonstration; production should use individual identities, HTTPS, and authorization policies.</p>
+<h3>How the portfolio fits together</h3>
+<p>The three enhancements form one story about full-stack development. The software design work makes the API easier to maintain and safer to operate. The recommendation algorithm adds user-focused logic with a clear performance trade-off. The database work improves consistency and gives the API bounded, validated ways to retrieve trips. Showing original and enhanced versions beside their narratives lets a reviewer see both the starting point and the decisions made during improvement.</p>
+<p>I have made progress toward all five CS outcomes through technical work, testing, explanations, and security-focused design. Collaboration and stakeholder decision support are the areas where I need the strongest next evidence: I want to incorporate reviewer input and show how it changed a decision. My next step is to keep building and presenting complete web applications while strengthening my code-review and deployment experience.</p>
+<h3>AI Use Acknowledgment</h3>
+<p>I used OpenAI ChatGPT to help organize and draft this self-assessment and portfolio materials. I will review the personal reflections to ensure they accurately represent my experience and follow the course AI policy (OpenAI, 2026).</p>
+<p>OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com.</p></div><p><a href="artifacts/CS499_Professional_Self_Assessment_DADINO.docx" download>Download the Word self-assessment</a></p></section><section class="tint"><div class="wrap section" id="artifacts"><p class="eyebrow">02 · SELECTED ARTIFACT</p><h2>Travlr Getaways</h2><p class="lead">A CS 465 full-stack travel application with an Express API, MongoDB records, Angular administration, and customer-facing pages.</p><div class="grid"><article class="card dark"><span class="tag">ORIGINAL</span><h3>Starting point</h3><p>The original application supports trip browsing, trip-detail requests, and administrative create, edit, and delete operations. Its API loads the full collection and needs stronger validation and access controls.</p><ul><li>Express and Handlebars customer site</li><li>Angular trip administration</li><li>Express and Mongoose API</li><li>MongoDB trip records</li></ul><a class="btn light" href="artifacts/original/Travlr_Getaways_CS465_Original_Source.zip" download>Download original source</a></article><article class="card"><span class="tag teal">ENHANCED</span><h3>Improved across three layers</h3><p>The enhanced version adds clearer service boundaries, secure administrative writes, top-K recommendations, normalized trip values, validated filters, and pagination.</p><ul><li>Server-side validation and safe errors</li><li>Bounded min-heap recommendations</li><li>Migration, indexes, and page metadata</li><li>Updated Angular forms and list</li></ul><a class="btn" href="artifacts/enhanced/Travlr_Getaways_CS465_Enhanced_Source.zip" download>Download enhanced source</a></article></div><div class="metrics"><div><b>O(n log K)</b><span>Bounded recommendation ranking</span></div><div><b>19</b><span>Automated unit tests passing after final API update</span></div><div><b>3</b><span>Connected enhancement categories</span></div></div><p class="note"><b>Verification:</b> The automated unit suite was rerun after the final controller correction; all 19 tests passed. A live migration and query-plan comparison still require a MongoDB instance.</p></div></section><section class="wrap section" id="review"><p class="eyebrow">03 · CODE REVIEW</p><h2>Review the original design and enhancement choices</h2><p class="lead">A walkthrough for peers or a manager, focused on existing behavior, code-review findings, and the rationale for each improvement.</p><div class="grid review"><div class="video"><video controls preload="metadata" poster="assets/review-poster.jpg" aria-label="Computer-narrated code review of Travlr Getaways"><source src="assets/CS499_Code_Review_DADINO.avi" type="video/x-msvideo">Your browser may not play AVI inline. Download it to view.</video><a href="assets/CS499_Code_Review_DADINO.avi" download>Download the narrated code review video (AVI)</a><p>The voice is computer-generated. Use the transcript to record a personal version if your instructor expects student narration.</p></div><article class="card"><h3>Review topics</h3><ol><li>Customer browsing and administration flows</li><li>Unbounded list, request validation, errors, and security</li><li>Service separation and administrator authorization</li><li>Bounded-heap recommendation trade-offs</li><li>Migration, indexes, and pagination</li></ol><a href="artifacts/CS499_Code_Review_Transcript_DADINO.docx" download>Download the Word transcript</a><br><a href="artifacts/CS499_Code_Review_Transcript_DADINO.txt" download>Plain-text transcript</a></article></div></section><section class="tint"><div class="wrap section" id="narratives"><p class="eyebrow">04 · LEARNING <article class="ncard"><details><summary><span>01</span><b>Software Design and Engineering</b></summary><div class="nbody"><p>CS 499 Milestone Two Enhancement Narrative</p>
+<p>Marcelo Dadino</p>
+<p>Artifact description</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application created for my CS 465 Full Stack Development coursework. It combines customer-facing pages rendered with Express and Handlebars, a Node and Express API, trip data managed with MongoDB and Mongoose, and an Angular administration interface. I selected the Module 6 version of the project as the starting point for this milestone.</p>
+<p>Why I selected it and what changed</p>
+<p>I selected Travlr because it gives me a practical example of software design across connected application layers. The original API placed database operations in its controller, accepted request bodies without an explicit field allow-list, returned inconsistent error details, and allowed any website origin to call the API. I separated trip operations into a service, added server-side validation for required and supported fields, standardized safe API error responses, restricted create, update, and delete actions to requests with an administrator bearer token, and replaced wildcard CORS with a configurable origin allow-list. The Angular administration service now asks for the token when a write is attempted and keeps it in memory for the page session. I also added six focused Node tests for validation and service behavior; all six passed. These changes demonstrate modular design, API boundaries, input validation, access control, error handling, and focused testing.</p>
+<p>Course outcomes and coverage</p>
+<p>This enhancement makes the clearest progress toward Outcome 4 by applying established software design practices and tools, and Outcome 5 by restricting administrative writes, allow-listing cross-origin access, validating input, and avoiding internal error details in API responses. The accompanying narrative and code comments support Outcome 2 by explaining the work for an instructor or future maintainer. I have not yet demonstrated Outcome 1 fully because I still need to obtain and incorporate instructor or peer feedback. The six tests use a mock data model, so database-backed integration behavior still needs to be checked before I describe the enhancement as fully verified.</p>
+<p>Reflection on the enhancement process</p>
+<p>The main lesson I learned is that reliable software depends on clear responsibilities between routes, controllers, services, and validation. Client-side form checks help users, but the server must enforce the API contract because requests can come from outside the Angular interface. One challenge was adding administrator authorization without breaking the existing administration workflow; I addressed it by prompting for a token on the first write and holding it only in memory. This shared-token approach is suitable as a coursework demonstration, but a production application should use HTTPS and a full identity provider with individual accounts and authorization policies. I also learned to distinguish unit checks from database integration testing and to report the limits of the evidence accurately.</p>
+<p>AI Use Acknowledgment: OpenAI ChatGPT assisted with code changes, test drafting, and organizing this narrative. I reviewed the changes and will confirm that the description reflects my understanding before submission.</p><p><a href="artifacts/narratives/CS499_Milestone_Two_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article><article class="ncard"><details><summary><span>02</span><b>Algorithms and Data Structures</b></summary><div class="nbody"><h3>CS 499 Milestone Three Enhancement Narrative</h3>
+<p>Marcelo Dadino</p>
+<p>Artifact and origin</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application from my CS 465 Full Stack Development coursework. It includes an Express API, MongoDB and Mongoose trip data, an Angular administration interface, and customer-facing travel pages. I used the same artifact selected in Module One so I could add an algorithmic feature to an application I had already examined and planned to improve.</p>
+<p>Why I selected it and what changed</p>
+<p>Travlr gave me a practical place to apply algorithms and data structures to a user need. I added a recommendation endpoint at GET /api/trips/recommendations. It validates a traveler’s maximum budget, exact trip duration, optional interests, and requested result limit. It excludes trips outside the budget or duration, scores each remaining trip by the number of distinct interests found in its name, resort, or description, and returns the highest-scoring K trips. A bounded min-heap keeps the current lowest-ranked candidate at its root, so a better trip can replace it without sorting the entire catalog. Results with equal scores are ordered by trip code, which makes the output deterministic. This work demonstrates input validation, problem decomposition, heap operations, complexity analysis, and API development.</p>
+<p>Course outcomes and updates</p>
+<p>The enhancement follows the Module One plan and directly supports Outcome 3 by using and evaluating an algorithmic solution. It also supports Outcome 4 through implementation and focused testing, Outcome 5 through validation of user-controlled preferences, and Outcome 2 through the API documentation and this narrative. I added tests for invalid preferences, budget and duration filtering, interest scoring, ties, empty results, cases where K exceeds the match count, and heap replacement. All six algorithm-focused tests pass. I still need instructor feedback before I can show progress toward Outcome 1, which calls for collaboration and decision support.</p>
+<p>Reflection on the process</p>
+<p>One challenge was that the existing trip data stores price and duration as strings, such as “$1,500” and “7 days.” I added parsing that recognizes those existing formats and skips records whose values cannot be interpreted safely. Another challenge was making the heap preserve the same ranking rule as the final result order; tests for ties and replacement helped check that the worst candidate stays at the root and that better candidates displace it. I learned that algorithm performance depends on clearly defined eligibility and ranking rules as much as on the data structure. Scanning N records takes O(N log K) time in the worst case, the final ordering takes O(K log K), and the heap stores O(K) candidates while the database cursor streams records. The tests use a mock data model, so live MongoDB integration still needs to be verified.</p>
+<p>AI Use Acknowledgment</p>
+<p>OpenAI ChatGPT assisted with implementation ideas, test drafting, and organizing this narrative. I reviewed the generated material and will verify that the description reflects my understanding before submission (OpenAI, 2026).</p>
+<p>Reference</p>
+<p>OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/</p><p><a href="artifacts/narratives/CS499_Milestone_Three_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article><article class="ncard"><details><summary><span>03</span><b>Databases</b></summary><div class="nbody"><h3>CS 499 Milestone Four Database Enhancement Narrative</h3>
+<p>Marcelo Dadino</p>
+<p>Artifact and origin</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application created for my CS 465 Full Stack Development coursework. It includes an Express API, trip records stored in MongoDB through Mongoose, an Angular administration application, and customer-facing travel pages. The original database stored trip length as text such as “7 days” and per-person price as text such as “$1,500.” I continued with the same artifact selected in Module One so the database enhancement would fit the existing application.</p>
+<p>Why I selected it and how it changed</p>
+<p>I selected Travlr because its trip records and list operations gave me concrete ways to apply database design, data normalization, validation, indexing, and pagination. I changed the schema to store duration as the integer lengthNights and price as integer perPersonCents. The migration script supports a no-write dry run by default, reports invalid records for manual review, and can be rerun safely with --apply. It creates a unique index on trip code and compound indexes for the actual list sorting paths. The trip API now validates allow-listed filters and sort fields, caps page size, and returns page metadata. I also updated the Angular types, forms, trip cards, and list view so users can filter, sort, navigate pages, enter prices in dollars, and see prices displayed correctly.</p>
+<p>Course outcomes and progress</p>
+<p>This enhancement follows the database plan from Module One. It most directly demonstrates Outcome 3 by using explicit numeric fields, indexes, query filters, and paginated results; Outcome 4 through the migration and application changes; Outcome 5 by validating migration data and constraining query options; and Outcome 2 through the API documentation and this explanation. I added tests for currency and duration conversion, migration idempotence, filter validation, sort validation, and pagination. All 19 automated unit checks passed. I also included a script that compares MongoDB query plans for the price index. I could not run the migration or query-plan comparison against a live MongoDB database in this workspace, so those database execution results still need to be collected. I will also need instructor feedback to strengthen evidence for Outcome 1.</p>
+<p>Reflection on the enhancement process</p>
+<p>The biggest design challenge was deciding how to convert legacy “days” into a number of nights without silently changing meaning. I documented the conversion rule: N days becomes N-1 nights, explicit night counts stay unchanged, and a one-day trip is reported for manual review because it cannot become a positive night count. Currency conversion uses integer cents to avoid floating-point price storage. I learned that a data migration needs to make invalid values visible, preserve a repeatable path, and coordinate changes across the database, API, and user interface. I also added a query-plan inspection command so I can examine whether MongoDB uses the expected price index once a database is available.</p>
+<p>AI Use Acknowledgment</p>
+<p>OpenAI ChatGPT assisted with the database implementation, tests, and organization of this narrative. I reviewed the work and will verify that the explanation reflects my understanding before submission (OpenAI, 2026).</p>
+<p>Reference</p>
+<p>OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/</p><p><a href="artifacts/narratives/CS499_Milestone_Four_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article></p><h2>Three enhancements, with their reasoning</h2><p class="lead">Open a narrative to read it and download the Word version.</p><div class="narratives"><article class="ncard"><details><summary><span>01</span><b>Software Design and Engineering</b></summary><div class="nbody"><p>CS 499 Milestone Two Enhancement Narrative</p>
+<p>Marcelo Dadino</p>
+<p>Artifact description</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application created for my CS 465 Full Stack Development coursework. It combines customer-facing pages rendered with Express and Handlebars, a Node and Express API, trip data managed with MongoDB and Mongoose, and an Angular administration interface. I selected the Module 6 version of the project as the starting point for this milestone.</p>
+<p>Why I selected it and what changed</p>
+<p>I selected Travlr because it gives me a practical example of software design across connected application layers. The original API placed database operations in its controller, accepted request bodies without an explicit field allow-list, returned inconsistent error details, and allowed any website origin to call the API. I separated trip operations into a service, added server-side validation for required and supported fields, standardized safe API error responses, restricted create, update, and delete actions to requests with an administrator bearer token, and replaced wildcard CORS with a configurable origin allow-list. The Angular administration service now asks for the token when a write is attempted and keeps it in memory for the page session. I also added six focused Node tests for validation and service behavior; all six passed. These changes demonstrate modular design, API boundaries, input validation, access control, error handling, and focused testing.</p>
+<p>Course outcomes and coverage</p>
+<p>This enhancement makes the clearest progress toward Outcome 4 by applying established software design practices and tools, and Outcome 5 by restricting administrative writes, allow-listing cross-origin access, validating input, and avoiding internal error details in API responses. The accompanying narrative and code comments support Outcome 2 by explaining the work for an instructor or future maintainer. I have not yet demonstrated Outcome 1 fully because I still need to obtain and incorporate instructor or peer feedback. The six tests use a mock data model, so database-backed integration behavior still needs to be checked before I describe the enhancement as fully verified.</p>
+<p>Reflection on the enhancement process</p>
+<p>The main lesson I learned is that reliable software depends on clear responsibilities between routes, controllers, services, and validation. Client-side form checks help users, but the server must enforce the API contract because requests can come from outside the Angular interface. One challenge was adding administrator authorization without breaking the existing administration workflow; I addressed it by prompting for a token on the first write and holding it only in memory. This shared-token approach is suitable as a coursework demonstration, but a production application should use HTTPS and a full identity provider with individual accounts and authorization policies. I also learned to distinguish unit checks from database integration testing and to report the limits of the evidence accurately.</p>
+<p>AI Use Acknowledgment: OpenAI ChatGPT assisted with code changes, test drafting, and organizing this narrative. I reviewed the changes and will confirm that the description reflects my understanding before submission.</p><p><a href="artifacts/narratives/CS499_Milestone_Two_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article><article class="ncard"><details><summary><span>02</span><b>Algorithms and Data Structures</b></summary><div class="nbody"><h3>CS 499 Milestone Three Enhancement Narrative</h3>
+<p>Marcelo Dadino</p>
+<p>Artifact and origin</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application from my CS 465 Full Stack Development coursework. It includes an Express API, MongoDB and Mongoose trip data, an Angular administration interface, and customer-facing travel pages. I used the same artifact selected in Module One so I could add an algorithmic feature to an application I had already examined and planned to improve.</p>
+<p>Why I selected it and what changed</p>
+<p>Travlr gave me a practical place to apply algorithms and data structures to a user need. I added a recommendation endpoint at GET /api/trips/recommendations. It validates a traveler’s maximum budget, exact trip duration, optional interests, and requested result limit. It excludes trips outside the budget or duration, scores each remaining trip by the number of distinct interests found in its name, resort, or description, and returns the highest-scoring K trips. A bounded min-heap keeps the current lowest-ranked candidate at its root, so a better trip can replace it without sorting the entire catalog. Results with equal scores are ordered by trip code, which makes the output deterministic. This work demonstrates input validation, problem decomposition, heap operations, complexity analysis, and API development.</p>
+<p>Course outcomes and updates</p>
+<p>The enhancement follows the Module One plan and directly supports Outcome 3 by using and evaluating an algorithmic solution. It also supports Outcome 4 through implementation and focused testing, Outcome 5 through validation of user-controlled preferences, and Outcome 2 through the API documentation and this narrative. I added tests for invalid preferences, budget and duration filtering, interest scoring, ties, empty results, cases where K exceeds the match count, and heap replacement. All six algorithm-focused tests pass. I still need instructor feedback before I can show progress toward Outcome 1, which calls for collaboration and decision support.</p>
+<p>Reflection on the process</p>
+<p>One challenge was that the existing trip data stores price and duration as strings, such as “$1,500” and “7 days.” I added parsing that recognizes those existing formats and skips records whose values cannot be interpreted safely. Another challenge was making the heap preserve the same ranking rule as the final result order; tests for ties and replacement helped check that the worst candidate stays at the root and that better candidates displace it. I learned that algorithm performance depends on clearly defined eligibility and ranking rules as much as on the data structure. Scanning N records takes O(N log K) time in the worst case, the final ordering takes O(K log K), and the heap stores O(K) candidates while the database cursor streams records. The tests use a mock data model, so live MongoDB integration still needs to be verified.</p>
+<p>AI Use Acknowledgment</p>
+<p>OpenAI ChatGPT assisted with implementation ideas, test drafting, and organizing this narrative. I reviewed the generated material and will verify that the description reflects my understanding before submission (OpenAI, 2026).</p>
+<p>Reference</p>
+<p>OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/</p><p><a href="artifacts/narratives/CS499_Milestone_Three_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article><article class="ncard"><details><summary><span>03</span><b>Databases</b></summary><div class="nbody"><h3>CS 499 Milestone Four Database Enhancement Narrative</h3>
+<p>Marcelo Dadino</p>
+<p>Artifact and origin</p>
+<p>The artifact I enhanced is Travlr Getaways, a full-stack travel application created for my CS 465 Full Stack Development coursework. It includes an Express API, trip records stored in MongoDB through Mongoose, an Angular administration application, and customer-facing travel pages. The original database stored trip length as text such as “7 days” and per-person price as text such as “$1,500.” I continued with the same artifact selected in Module One so the database enhancement would fit the existing application.</p>
+<p>Why I selected it and how it changed</p>
+<p>I selected Travlr because its trip records and list operations gave me concrete ways to apply database design, data normalization, validation, indexing, and pagination. I changed the schema to store duration as the integer lengthNights and price as integer perPersonCents. The migration script supports a no-write dry run by default, reports invalid records for manual review, and can be rerun safely with --apply. It creates a unique index on trip code and compound indexes for the actual list sorting paths. The trip API now validates allow-listed filters and sort fields, caps page size, and returns page metadata. I also updated the Angular types, forms, trip cards, and list view so users can filter, sort, navigate pages, enter prices in dollars, and see prices displayed correctly.</p>
+<p>Course outcomes and progress</p>
+<p>This enhancement follows the database plan from Module One. It most directly demonstrates Outcome 3 by using explicit numeric fields, indexes, query filters, and paginated results; Outcome 4 through the migration and application changes; Outcome 5 by validating migration data and constraining query options; and Outcome 2 through the API documentation and this explanation. I added tests for currency and duration conversion, migration idempotence, filter validation, sort validation, and pagination. All 19 automated unit checks passed. I also included a script that compares MongoDB query plans for the price index. I could not run the migration or query-plan comparison against a live MongoDB database in this workspace, so those database execution results still need to be collected. I will also need instructor feedback to strengthen evidence for Outcome 1.</p>
+<p>Reflection on the enhancement process</p>
+<p>The biggest design challenge was deciding how to convert legacy “days” into a number of nights without silently changing meaning. I documented the conversion rule: N days becomes N-1 nights, explicit night counts stay unchanged, and a one-day trip is reported for manual review because it cannot become a positive night count. Currency conversion uses integer cents to avoid floating-point price storage. I learned that a data migration needs to make invalid values visible, preserve a repeatable path, and coordinate changes across the database, API, and user interface. I also added a query-plan inspection command so I can examine whether MongoDB uses the expected price index once a database is available.</p>
+<p>AI Use Acknowledgment</p>
+<p>OpenAI ChatGPT assisted with the database implementation, tests, and organization of this narrative. I reviewed the work and will verify that the explanation reflects my understanding before submission (OpenAI, 2026).</p>
+<p>Reference</p>
+<p>OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/</p><p><a href="artifacts/narratives/CS499_Milestone_Four_Narrative_DADINO.docx" download>Download the Word narrative</a></p></div></details></article></div></div></section><section class="wrap section" id="outcomes"><p class="eyebrow">05 · COURSE OUTCOMES</p><h2>Evidence across all five outcomes</h2><div class="outcomes"><article><b>01</b><div><h3>Collaboration and decision support</h3><p>The review frames decisions for peers or a manager and invites feedback on ranking, migration evidence, and query needs. Instructor feedback was not included in the available materials.</p></div></article><article><b>02</b><div><h3>Professional communication</h3><p>The site, review, transcript, and narratives explain design choices, evidence, and limitations for a professional audience.</p></div></article><article><b>03</b><div><h3>Algorithmic problem solving</h3><p>Recommendation uses explicit eligibility, interest scoring, a bounded min-heap, deterministic ordering, and complexity analysis.</p></div></article><article><b>04</b><div><h3>Effective computing practices</h3><p>Service separation, validation, tests, schema migration, indexes, and pagination demonstrate engineering and database practice.</p></div></article><article><b>05</b><div><h3>Security mindset</h3><p>Server-side validation, allow-listed queries, administrative authorization, origin restrictions, and safe errors address design risks.</p></div></article></div></section><section class="wrap section ai"><p class="eyebrow">AI USE</p><h2>Transparent use of assistance</h2><p>ChatGPT assisted with organizing and drafting written materials and code-review narration. The video voice is computer-generated. Technical descriptions were checked against project files. Marcelo should review and personalize personal reflections before submission.</p><p><a href="https://github.com/MarceloDadino?tab=repositories" target="_blank" rel="noreferrer">GitHub repositories ↗</a> · <a href="https://marcelodadino.github.io" target="_blank" rel="noreferrer">Portfolio URL ↗</a></p></section></main><footer class="wrap"><span>Marcelo Dadino · CS 499</span><a href="#top">Back to top ↑</a><span>Accessible, responsive portfolio</span></footer><script src="script.js"></script></body></html>
